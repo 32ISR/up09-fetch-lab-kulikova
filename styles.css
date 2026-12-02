@@ -75,7 +75,16 @@ body {
 .card__price {
     font-weight: 700;
 }
-
+.card__date{
+    font-size: 12px;
+}
+.card__bpm{
+    font-size: 12px;
+}
+.card__belfot {
+    text-align: center;
+    margin-top: 20px;
+}
 .badge {
     font-size: 12px;
     padding: 4px 10px;
